@@ -80,6 +80,4 @@ Run `python main.py --question "How many listings are in Gurgaon?"` after settin
 Not run yet. After setting the Gemini key, run `python evaluation/evaluate_rag.py` and then `python -m src.report`; this replaces this line with the real score and failed questions.
 <!-- RESULTS:END -->
 
-## Interview explanation
 
-“I started with a large Indian property-listing dataset and made it analysis-ready in Pandas. I loaded the clean fields into SQLite, where I used SQL to find demand concentration, price levels, and project/seller presence. I also represented each listing as a graph relationship between a locality and the source's project/seller field. Finally, I converted the computed facts into embeddings. The Q&A layer retrieves only relevant facts before Gemini answers, and I measured it against twenty answers calculated directly in SQL. I clearly distinguish source data from calculated metrics and do not claim a project name is a verified builder when the source does not prove that.”
