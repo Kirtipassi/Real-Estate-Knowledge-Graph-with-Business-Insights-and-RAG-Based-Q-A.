@@ -1,0 +1,8 @@
+pandas>=2.0
+networkx>=3.0
+matplotlib>=3.7
+sentence-transformers>=2.2
+chromadb>=0.5
+google-genai>=1.0
+python-dotenv>=1.0
+kaggle>=1.6
